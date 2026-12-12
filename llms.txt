@@ -1,0 +1,19 @@
+# fieldservice-video-room-python
+
+> A typed Python field-service session that pairs an RTC room with a signed work-order photo upload.
+
+## What this repository proves
+
+User outcome: Shows a typed work-order handoff with room access and a bounded photo upload.
+Use case: field-service sessions
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.rtc.room.create`
+
+Infrai capabilities used: rtc.room.create, rtc.token.issue, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_session.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
